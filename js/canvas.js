@@ -237,9 +237,8 @@ var canvas = (function(canvas) {
 			if (cycle && !!cycle.cycles && cycle.isTurning) {
 				ctx.font= cycle.cycles.includes('T') || cycle.cycles.includes('t') ? "16px 楷体 bold" :
 													"12px 楷体 bold";
-				ctx.fillStyle = cycle.cycles.includes('M') ? 'red' : 
-					cycle.cycles.includes('Q') ? 'blue' :
-					cycle.cycles.includes('T') || cycle.cycles.includes('t') ? 'red' :
+				ctx.fillStyle = cycle.cycles.includes('M') || cycle.cycles.includes('t') ? 'red' : 
+					cycle.cycles.includes('Q') || cycle.cycles.includes('T') ? 'blue' :
 					cycle.cycles.includes('m') || cycle.cycles.includes('q') ? 'green' :
 					cycle.cycles.includes('H') || cycle.cycles.includes('P') ? 'black' :
 					cycle.cycles.includes('s') || cycle.cycles.includes('S') ? 'grey' : Configure.site_color;
